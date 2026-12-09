@@ -1,0 +1,1 @@
+function c(u,i,n,l){const e=u===null?null:(u+(i??0))*1e4,t=e!==null&&Number.isFinite(e)&&e>0&&n!==null&&l!==null&&Number.isFinite(n)&&Number.isFinite(l)&&Math.abs(e-n-l)<=1;return{invested:e,recovered:t?l:null,payback:t?l/e:null,verified:t}}export{c as s};
