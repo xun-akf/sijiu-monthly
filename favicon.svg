@@ -1,4 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
   <rect width="64" height="64" rx="15" fill="#075b3b"/>
-  <text x="32" y="42" text-anchor="middle" fill="#fff" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="28" font-weight="700" letter-spacing="-2">四九</text>
+  <g fill="#fff" font-family="'Microsoft YaHei','PingFang SC',sans-serif" font-size="26" font-weight="700" text-anchor="middle" dominant-baseline="central">
+    <text x="18.5" y="32">四</text>
+    <text x="45.5" y="32">九</text>
+  </g>
 </svg>
